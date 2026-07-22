@@ -17,7 +17,12 @@ INSTALLED_APPS = [
     # Third party
     'rest_framework',
     'corsheaders',
-    # Local apps (we'll add these soon)
+    # Local apps
+    'accounts',
+    'services',
+    'content',
+    'contact',
+    'communications',
 ]
 
 MIDDLEWARE = [
@@ -92,3 +97,5 @@ REST_FRAMEWORK = {
         'rest_framework.permissions.IsAuthenticatedOrReadOnly',
     ),
 }
+# Custom user model
+AUTH_USER_MODEL = 'accounts.User'
